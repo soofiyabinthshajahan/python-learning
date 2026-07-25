@@ -5,3 +5,6 @@ def sum(a, b):
 
 
 sum(5, 10)
+
+def greeting(name):
+    print("Hello,", name)
